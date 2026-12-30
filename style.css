@@ -1,9 +1,9 @@
 
-/* =================================
+/* ==========================================
    BAMBEY HABILLEMENT 66
-   Design : Luxe africain
+   Design professionnel et élégant
    Couleurs : Noir, beige et or
-================================= */
+========================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 
@@ -38,7 +38,9 @@ a {
     text-decoration: none;
 }
 
-/* NAVIGATION */
+/* ==========================================
+   NAVIGATION
+========================================== */
 
 header {
     width: 100%;
@@ -70,7 +72,7 @@ header h1,
 .navbar a {
     color: #eee8dc;
     font-size: 14px;
-    transition: 0.3s;
+    transition: color 0.3s;
 }
 
 .navbar a:hover {
@@ -86,7 +88,9 @@ header h1,
     cursor: pointer;
 }
 
-/* ACCUEIL */
+/* ==========================================
+   ACCUEIL
+========================================== */
 
 .hero {
     min-height: 680px;
@@ -94,8 +98,12 @@ header h1,
     align-items: center;
     padding: 90px 8%;
     background:
-        linear-gradient(90deg, rgba(15,13,10,0.92), rgba(15,13,10,0.35)),
-        url("images/modele-01.jpg") center 35%/cover no-repeat;
+        linear-gradient(
+            90deg,
+            rgba(15,13,10,0.75),
+            rgba(15,13,10,0.15)
+        ),
+        url("images/modele-03.jpg") center 35%/cover no-repeat;
 }
 
 .hero-content {
@@ -156,10 +164,12 @@ header h1,
     color: var(--noir);
 }
 
-/* SECTIONS GENERALES */
+/* ==========================================
+   SECTIONS GENERALES
+========================================== */
 
 section {
-    padding: 90px 8%;
+    padding: 85px 8%;
 }
 
 .section-title {
@@ -190,7 +200,9 @@ section {
     margin: 20px auto 0;
 }
 
-/* A PROPOS */
+/* ==========================================
+   A PROPOS
+========================================== */
 
 .about {
     background: var(--blanc);
@@ -208,7 +220,9 @@ section {
     margin-bottom: 18px;
 }
 
-/* SERVICES */
+/* ==========================================
+   SERVICES
+========================================== */
 
 .services {
     background: var(--beige);
@@ -229,7 +243,7 @@ section {
 }
 
 .service-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-5px);
     box-shadow: 0 15px 35px rgba(0,0,0,0.1);
 }
 
@@ -243,167 +257,166 @@ section {
     color: var(--texte);
 }
 
-/* GALERIE */
+/* ==========================================
+   GALERIE DES CREATIONS
+========================================== */
 
 .gallery {
-    background: var(--noir);
-    color: white;
+    padding: 80px 8%;
+    background: #f8f6f1;
+    color: var(--noir);
 }
 
-.gallery .section-title h2 {
-    color: white;
+.section-header {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.section-subtitle {
+    color: #a17b43;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.section-header h2 {
+    color: #202020;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.section-header > p:last-child {
+    color: #666;
+    line-height: 1.7;
 }
 
 .gallery-grid {
+    max-width: 1050px;
+    margin: auto;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px;
-    max-width: 950px;
-    margin: auto;
 }
 
 .gallery-card {
-    background: var(--noir-clair);
+    background: white;
     overflow: hidden;
-    border: 1px solid rgba(198,161,91,0.3);
-    transition: 0.3s;
-}
-
-.gallery-card:hover {
-    transform: translateY(-7px);
-    border-color: var(--or);
 }
 
 .gallery-card img {
     width: 100%;
-    height: 430px;
-    object-fit: cover;
+    height: 420px;
     display: block;
-    transition: transform 0.5s;
+    object-fit: cover;
+    object-position: center;
 }
 
-.gallery-card:hover img {
-    transform: scale(1.04);
+.gallery-info {
+    padding: 20px 22px;
 }
 
-.gallery-card h3 {
-    color: var(--or-clair);
+.gallery-info h3 {
+    color: #222;
     font-family: 'Playfair Display', serif;
-    font-size: 24px;
-    padding: 20px 22px 5px;
+    font-size: 19px;
+    margin-bottom: 8px;
 }
 
-.gallery-card p {
-    color: #d1c7b5;
-    padding: 0 22px 10px;
+.gallery-info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
 }
 
-.gallery-card .btn {
-    margin: 10px 22px 25px;
-}
-
-/* CONTACT */
+/* ==========================================
+   CONTACT
+========================================== */
 
 .contact {
+    padding: 80px 8%;
     background: var(--noir);
     color: white;
     text-align: center;
 }
 
 .contact-container {
-    max-width: 1100px;
+    max-width: 1050px;
     margin: auto;
 }
 
 .contact-subtitle {
-    color: var(--or);
-    letter-spacing: 4px;
-    font-size: 13px;
-    font-weight: bold;
+    color: var(--or-clair);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
     margin-bottom: 15px;
 }
 
-.contact h2 {
+.contact-container h2 {
     color: var(--or-clair);
     font-family: 'Playfair Display', serif;
-    font-size: 42px;
+    font-size: 36px;
     margin-bottom: 20px;
 }
 
 .contact-description {
     max-width: 650px;
-    margin: 0 auto 50px;
+    margin: 0 auto 40px;
     color: #d0cbc2;
     line-height: 1.8;
 }
 
 .contact-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
 }
 
 .contact-card {
     display: block;
-    padding: 35px 20px;
+    padding: 28px 20px;
     background: var(--noir-clair);
-    border: 1px solid #66512e;
-    border-radius: 8px;
+    border: 1px solid #45413a;
     color: white;
     transition: 0.3s;
 }
 
 .contact-card:hover {
-    transform: translateY(-8px);
-    border-color: var(--or-clair);
-}
-
-.contact-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 55px;
-    height: 55px;
-    border-radius: 50%;
-    background: var(--or);
-    color: var(--noir);
-    font-size: 26px;
-    margin-bottom: 18px;
+    background: #302b23;
+    border-color: var(--or);
 }
 
 .contact-card h3 {
     color: var(--or-clair);
     font-family: 'Playfair Display', serif;
-    font-size: 22px;
+    font-size: 20px;
     margin-bottom: 10px;
 }
 
 .contact-card p {
     color: #d0cbc2;
-    margin-bottom: 20px;
+    font-size: 14px;
 }
 
 .contact-link {
+    display: inline-block;
+    margin-top: 12px;
     color: var(--or-clair);
-    font-weight: bold;
-}
-
-.contact-card.whatsapp .contact-icon {
-    background: #25d366;
-    color: white;
-}
-
-.contact-card.whatsapp h3 {
-    color: #25d366;
+    font-size: 13px;
+    font-weight: 600;
 }
 
 .contact-bottom {
     color: var(--or-clair);
-    margin-top: 45px;
-    font-style: italic;
+    margin-top: 40px;
+    font-size: 14px;
 }
 
-/* FOOTER */
+/* ==========================================
+   PIED DE PAGE
+========================================== */
 
 footer {
     background: #0e0d0b;
@@ -417,9 +430,12 @@ footer p {
     font-size: 14px;
 }
 
-/* RESPONSIVE */
+/* ==========================================
+   RESPONSIVE : TABLETTES
+========================================== */
 
 @media (max-width: 850px) {
+
     header {
         padding: 16px 5%;
     }
@@ -455,9 +471,14 @@ footer p {
     }
 }
 
-@media (max-width: 600px) {
+/* ==========================================
+   RESPONSIVE : TELEPHONES
+========================================== */
+
+@media (max-width: 650px) {
+
     section {
-        padding: 65px 6%;
+        padding: 60px 6%;
     }
 
     .hero {
@@ -471,8 +492,8 @@ footer p {
     }
 
     .section-title h2,
-    .contact h2 {
-        font-size: 32px;
+    .contact-container h2 {
+        font-size: 30px;
     }
 
     .services-grid,
@@ -480,8 +501,20 @@ footer p {
         grid-template-columns: 1fr;
     }
 
+    .gallery {
+        padding: 55px 6%;
+    }
+
     .gallery-card img {
-        height: 360px;
+        height: 350px;
+    }
+
+    .section-header h2 {
+        font-size: 29px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
     }
 
     header h1,
@@ -489,179 +522,3 @@ footer p {
         font-size: 17px;
     }
 }
-
-/* GALERIE DES CREATIONS */
-.gallery {
-    padding: 80px 8%;
-    background: #f8f6f1;
-}
-
-.section-header {
-    max-width: 700px;
-    margin: 0 auto 40px;
-    text-align: center;
-}
-
-.section-subtitle {
-    color: #a17b43;
-    font-size: 12px;
-    letter-spacing: 3px;
-    font-weight: 600;
-}
-
-.section-header h2 {
-    color: #202020;
-    font-size: 36px;
-    margin: 12px 0;
-}
-
-.section-header > p:last-child {
-    color: #666;
-    line-height: 1.7;
-}
-
-.gallery-grid {
-    max-width: 1050px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
-}
-
-.gallery-card {
-    background: #fff;
-    overflow: hidden;
-}
-
-.gallery-card img {
-    width: 100%;
-    height: 420px;
-    display: block;
-    object-fit: cover;
-    object-position: center;
-}
-
-.gallery-info {
-    padding: 20px 22px;
-}
-
-.gallery-info h3 {
-    color: #222;
-    font-size: 19px;
-    margin: 0 0 8px;
-}
-
-.gallery-info p {
-    color: #777;
-    font-size: 14px;
-    line-height: 1.6;
-    margin: 0;
-}
-
-@media (max-width: 650px) {
-    .gallery {
-        padding: 55px 6%;
-    }
-
-    .gallery-grid {
-        grid-template-columns: 1fr;
-        gap: 22px;
-    }
-
-    .gallery-card img {
-        height: 350px;
-    }
-
-    .section-header h2 {
-        font-size: 29px;
-    }
-}
-
-/* GALERIE DES CREATIONS */
-.gallery {
-    padding: 80px 8%;
-    background: #f8f6f1;
-}
-
-.section-header {
-    max-width: 700px;
-    margin: 0 auto 40px;
-    text-align: center;
-}
-
-.section-subtitle {
-    color: #a17b43;
-    font-size: 12px;
-    letter-spacing: 3px;
-    font-weight: 600;
-}
-
-.section-header h2 {
-    color: #202020;
-    font-size: 36px;
-    margin: 12px 0;
-}
-
-.section-header > p:last-child {
-    color: #666;
-    line-height: 1.7;
-}
-
-.gallery-grid {
-    max-width: 1050px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
-}
-
-.gallery-card {
-    background: #fff;
-    overflow: hidden;
-}
-
-.gallery-card img {
-    width: 100%;
-    height: 420px;
-    display: block;
-    object-fit: cover;
-    object-position: center;
-}
-
-.gallery-info {
-    padding: 20px 22px;
-}
-
-.gallery-info h3 {
-    color: #222;
-    font-size: 19px;
-    margin: 0 0 8px;
-}
-
-.gallery-info p {
-    color: #777;
-    font-size: 14px;
-    line-height: 1.6;
-    margin: 0;
-}
-
-@media (max-width: 650px) {
-    .gallery {
-        padding: 55px 6%;
-    }
-
-    .gallery-grid {
-        grid-template-columns: 1fr;
-        gap: 22px;
-    }
-
-    .gallery-card img {
-        height: 350px;
-    }
-
-    .section-header h2 {
-        font-size: 29px;
-    }
-}
-
-
