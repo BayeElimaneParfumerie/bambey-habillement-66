@@ -107,11 +107,12 @@ header h1,
 }
 
 .hero-content {
-    max-width: 480px;
+    max-width: 420px;
     color: white;
     position: relative;
     z-index: 2;
     margin-left: 0;
+    transform: translateX(-20px);
 }
 
 .hero-content p {
