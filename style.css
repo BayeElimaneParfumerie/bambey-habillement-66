@@ -577,3 +577,91 @@ footer p {
     }
 }
 
+/* GALERIE DES CREATIONS */
+.gallery {
+    padding: 80px 8%;
+    background: #f8f6f1;
+}
+
+.section-header {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.section-subtitle {
+    color: #a17b43;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.section-header h2 {
+    color: #202020;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.section-header > p:last-child {
+    color: #666;
+    line-height: 1.7;
+}
+
+.gallery-grid {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.gallery-card {
+    background: #fff;
+    overflow: hidden;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 420px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.gallery-info {
+    padding: 20px 22px;
+}
+
+.gallery-info h3 {
+    color: #222;
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.gallery-info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+    .gallery {
+        padding: 55px 6%;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .gallery-card img {
+        height: 350px;
+    }
+
+    .section-header h2 {
+        font-size: 29px;
+    }
+}
+
+
