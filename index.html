@@ -4,17 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bambey Habillement 66 - Couture masculine africaine traditionnelle et moderne.">
-    <title>Bambey Habillement 66</title>
+
+    <meta name="description" content="Bambey Habillement 66 : couture masculine africaine, créations traditionnelles et modernes.">
+
+    <title>Bambey Habillement 66 | Couture masculine</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <h1>BAMBEY HABILLEMENT 66</h1>
-        <p>L'élégance africaine, notre signature.</p>
+    <!-- BARRE DE NAVIGATION -->
+    <header class="header">
+        <a href="#accueil" class="logo">
+            BAMBEY <span>HABILLEMENT 66</span>
+        </a>
 
-        <nav>
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
             <a href="#accueil">Accueil</a>
             <a href="#apropos">À propos</a>
             <a href="#services">Nos services</a>
@@ -23,55 +35,247 @@
         </nav>
     </header>
 
-    <main>
-        <section id="accueil">
-            <h2>L'élégance africaine au masculin</h2>
-            <p>
-                Découvrez notre univers de couture masculine,
-                entre tradition africaine et modernité.
+
+    <!-- ACCUEIL -->
+    <section class="hero" id="accueil">
+
+        <div class="hero-content">
+
+            <p class="surtitre">L'ART DE LA COUTURE MASCULINE</p>
+
+            <h1>
+                L'élégance africaine,
+                <span>notre signature.</span>
+            </h1>
+
+            <p class="hero-description">
+                Découvrez l'univers de Bambey Habillement 66,
+                où le savoir-faire artisanal rencontre
+                l'élégance traditionnelle et moderne.
             </p>
-            <a class="bouton" href="https://wa.me/221782520328">
-                Commander sur WhatsApp
+
+            <div class="hero-buttons">
+                <a href="#creations" class="btn btn-gold">
+                    Découvrir nos créations
+                </a>
+
+                <a href="https://wa.me/221782520328"
+                   class="btn btn-outline"
+                   target="_blank">
+                    Nous contacter
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRESENTATION -->
+    <section class="about section" id="apropos">
+
+        <div class="section-heading">
+            <p class="surtitre">NOTRE UNIVERS</p>
+            <h2>À propos de <span>nous</span></h2>
+            <div class="ligne"></div>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-text">
+                <h3>La passion de la couture et de l'élégance</h3>
+
+                <p>
+                    Bienvenue chez Bambey Habillement 66,
+                    un atelier dédié à la couture masculine.
+                </p>
+
+                <p>
+                    Nous mettons en valeur le savoir-faire africain
+                    à travers des créations inspirées des traditions
+                    vestimentaires du Sénégal et d'autres pays
+                    d'Afrique.
+                </p>
+
+                <p>
+                    Notre univers associe les styles traditionnels
+                    et modernes pour proposer des vêtements
+                    masculins élégants et soignés.
+                </p>
+
+                <a href="#contact" class="btn btn-gold">
+                    Parlons de votre projet
+                </a>
+            </div>
+
+            <div class="about-decoration">
+                <span>66</span>
+                <p>L'élégance masculine</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+    <section class="services section" id="services">
+
+        <div class="section-heading">
+            <p class="surtitre">NOTRE SAVOIR-FAIRE</p>
+            <h2>Nos <span>spécialités</span></h2>
+            <div class="ligne"></div>
+            <p>Des créations masculines inspirées de la richesse africaine.</p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <div class="service-icon">✂</div>
+                <h3>Couture traditionnelle</h3>
+                <p>
+                    Boubous, grands boubous et tenues
+                    traditionnelles africaines.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">♛</div>
+                <h3>Couture moderne</h3>
+                <p>
+                    Costumes, ensembles modernes
+                    et vêtements masculins élégants.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">✧</div>
+                <h3>Inspirations africaines</h3>
+                <p>
+                    Des créations inspirées des cultures
+                    vestimentaires du Sénégal et d'Afrique.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALERIE -->
+    <section class="creations section" id="creations">
+
+        <div class="section-heading">
+            <p class="surtitre">NOTRE COLLECTION</p>
+            <h2>Nos <span>créations</span></h2>
+            <div class="ligne"></div>
+            <p>Découvrez quelques réalisations de notre atelier.</p>
+        </div>
+
+        <div class="galerie">
+
+            <article class="modele">
+                <img src="images/modele-01.jpg"
+                     alt="Première création masculine de Bambey Habillement 66">
+
+                <div class="modele-info">
+                    <h3>Modèle Élégance</h3>
+                    <p>Création masculine traditionnelle</p>
+
+                    <a href="https://wa.me/221782520328"
+                       class="btn btn-gold"
+                       target="_blank">
+                        Commander
+                    </a>
+                </div>
+            </article>
+
+            <article class="modele">
+                <img src="images/modele-02.jpg"
+                     alt="Deuxième création masculine de Bambey Habillement 66">
+
+                <div class="modele-info">
+                    <h3>Modèle Prestige</h3>
+                    <p>Création masculine africaine</p>
+
+                    <a href="https://wa.me/221782520328"
+                       class="btn btn-gold"
+                       target="_blank">
+                        Commander
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="galerie-note">
+            D'autres créations seront bientôt disponibles.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+        <div class="section-heading">
+            <p class="surtitre">RESTONS EN CONTACT</p>
+            <h2>Contactez <span>notre atelier</span></h2>
+            <div class="ligne"></div>
+            <p>Une envie, un modèle ou un projet de couture ? Parlons-en !</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <a href="tel:+221782520328" class="contact-card">
+                <span>☎</span>
+                <h3>Appel téléphonique</h3>
+                <p>78 252 03 28</p>
             </a>
-        </section>
 
-        <section id="apropos">
-            <h2>À propos de nous</h2>
-            <p>
-                Bambey Habillement 66 met en valeur la mode masculine
-                africaine à travers des créations élégantes et soignées.
-            </p>
-        </section>
-
-        <section id="services">
-            <h2>Nos services</h2>
-            <p>Couture traditionnelle et moderne pour hommes.</p>
-            <p>Boubous, grands boubous, costumes et tenues africaines.</p>
-        </section>
-
-        <section id="creations">
-            <h2>Nos créations</h2>
-            <p>Découvrez prochainement notre collection de créations.</p>
-        </section>
-
-        <section id="contact">
-            <h2>Contactez-nous</h2>
-            <p>Téléphone : 78 252 03 28</p>
-            <a class="bouton" href="https://wa.me/221782520328">
-                WhatsApp
+            <a href="https://wa.me/221782520328"
+               class="contact-card"
+               target="_blank">
+                <span>✉</span>
+                <h3>WhatsApp</h3>
+                <p>Écrivez-nous directement</p>
             </a>
-            <a class="bouton" href="https://www.tiktok.com/@latgnilane66">
-                TikTok
-            </a>
-            <a class="bouton" href="tel:+221782520328">
-                Nous appeler
-            </a>
-        </section>
-    </main>
 
-    <footer>
-        <p>© 2026 Bambey Habillement 66. Tous droits réservés.</p>
+            <a href="https://www.tiktok.com/@latgnilane66"
+               class="contact-card"
+               target="_blank">
+                <span>♪</span>
+                <h3>TikTok</h3>
+                <p>@latgnilane66</p>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+
+        <h2>BAMBEY HABILLEMENT 66</h2>
+
+        <p>L'élégance africaine, notre signature.</p>
+
+        <div class="footer-links">
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#creations">Créations</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © <span id="year">2026</span> Bambey Habillement 66.
+            Tous droits réservés.
+        </p>
+
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
