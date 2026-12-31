@@ -164,7 +164,6 @@ header h1,
     transform: translateY(-2px);
 }
 
-
 .btn-outline {
     background: transparent;
     color: white;
@@ -177,6 +176,7 @@ header h1,
     border-color: var(--or);
     transform: translateY(-2px);
 }
+
 /* ==========================================
    SECTIONS GENERALES
 ========================================== */
@@ -502,10 +502,30 @@ footer p {
         padding: 60px 6%;
     }
 
+    /* Photo complète sur téléphone */
     .hero {
-        min-height: 570px;
-        padding: 70px 7%;
-        background-position: 60% center;
+        min-height: auto;
+        display: flex;
+        align-items: flex-start;
+        padding: calc(66.67vw + 30px) 7% 60px;
+        background-color: var(--noir);
+        background-image:
+            linear-gradient(
+                to bottom,
+                rgba(15,13,10,0) 55%,
+                rgba(15,13,10,0.15) 75%,
+                var(--noir) 100%
+            ),
+            url("images/modele-04.jpg");
+        background-size: 100% auto;
+        background-position: center top;
+        background-repeat: no-repeat;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        margin-left: 0;
+        transform: none;
     }
 
     .hero h2 {
