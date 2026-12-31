@@ -1,43 +1,57 @@
 
+// ======================================
+// BAMBEY HABILLEMENT 66
+// MENU ET ANNEE AUTOMATIQUE
+// ======================================
+
+
 // MENU POUR TELEPHONE
 
 const menuToggle = document.getElementById("menu-toggle");
 const navbar = document.getElementById("navbar");
 
-menuToggle.addEventListener("click", function () {
+if (menuToggle && navbar) {
 
-    navbar.classList.toggle("active");
+    menuToggle.addEventListener("click", function () {
 
-    const menuOuvert = navbar.classList.contains("active");
+        navbar.classList.toggle("active");
 
-    menuToggle.textContent = menuOuvert ? "✕" : "☰";
+        const menuOuvert = navbar.classList.contains("active");
 
-    menuToggle.setAttribute("aria-expanded", menuOuvert);
+        menuToggle.textContent = menuOuvert ? "✕" : "☰";
 
-});
-
-
-// FERMER LE MENU APRES UN CLIC
-
-const liensMenu = document.querySelectorAll(".navbar a");
-
-liensMenu.forEach(function (lien) {
-
-    lien.addEventListener("click", function () {
-
-        navbar.classList.remove("active");
-
-        menuToggle.textContent = "☰";
-
-        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-expanded", menuOuvert);
 
     });
 
-});
+
+    // FERMER LE MENU APRES UN CLIC
+
+    const liensMenu = navbar.querySelectorAll("a");
+
+    liensMenu.forEach(function (lien) {
+
+        lien.addEventListener("click", function () {
+
+            navbar.classList.remove("active");
+
+            menuToggle.textContent = "☰";
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+        });
+
+    });
+
+}
 
 
 // ANNEE AUTOMATIQUE DANS LE FOOTER
 
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+const yearElement = document.getElementById("year");
 
+if (yearElement) {
+
+    yearElement.textContent = new Date().getFullYear();
+
+}
